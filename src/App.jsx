@@ -842,7 +842,7 @@ export default function App() {
   ];
 
   return (
-    <div style={{fontFamily:"'DM Sans',sans-serif",background:"#F6F4F0",minHeight:"100vh"}}>
+    <div style={{fontFamily:"'DM Sans',sans-serif",background:"#F6F4F0",minHeight:"100vh",width:"100vw",overflowX:"hidden"}}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@400;500;600&display=swap');
         @keyframes toastIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
@@ -851,11 +851,11 @@ export default function App() {
         ::-webkit-scrollbar{width:5px}::-webkit-scrollbar-thumb{background:#ddd;border-radius:3px}
       `}</style>
 
-      {/* NAVBAR */}
       <nav style={{
         background:"#0f0f1a",color:"#fff",
         display:"flex",alignItems:"center",justifyContent:"space-between",
         padding:"0 28px",height:64,position:"sticky",top:0,zIndex:500,
+        width:"100%", boxSizing:"border-box",
         boxShadow:"0 2px 30px rgba(0,0,0,.4)"
       }}>
         <div style={{display:"flex",alignItems:"center",gap:10}}>
@@ -921,7 +921,7 @@ export default function App() {
       )}
 
       {/* MAIN */}
-      <main style={{maxWidth:1200,margin:"0 auto",padding:"32px 20px",animation:"fadeUp .35s ease"}}>
+      <main style={{maxWidth:"100%",width:"100%",padding:"32px 40px",animation:"fadeUp .35s ease",boxSizing:"border-box"}}>
         {page==="restaurants" && <RestaurantsPage user={user} cart={cart} onAdd={addToCart} onRemove={removeFromCart} toast={toast}/>}
         {page==="orders"      && <OrdersPage      user={user} orders={orders} onCancel={handleCancel}/>}
         {page==="payments"    && <PaymentsPage    user={user} payments={payments} setPayments={setPayments} toast={toast}/>}
