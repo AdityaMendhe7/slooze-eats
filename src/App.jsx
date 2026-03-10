@@ -190,6 +190,7 @@ function LoginScreen({ onLogin }) {
     <div style={{
       minHeight:"100vh", background:"#0f0f1a",
       display:"flex", alignItems:"center", justifyContent:"center",
+      width:"100%",
       fontFamily:"'Playfair Display',Georgia,serif",
       backgroundImage:"radial-gradient(ellipse at 20% 50%, #1a1a3e 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, #2d1b3e 0%, transparent 50%)"
     }}>
@@ -202,7 +203,7 @@ function LoginScreen({ onLogin }) {
         ::-webkit-scrollbar{width:5px} ::-webkit-scrollbar-thumb{background:#ddd;border-radius:3px}
       `}</style>
 
-      <div style={{animation:"fadeUp .5s ease",maxWidth:900,width:"100%",padding:24}}>
+      <div style={{animation:"fadeUp .5s ease",width:"100%",padding:24}}>
         <div style={{textAlign:"center",marginBottom:48}}>
           <div style={{fontSize:48,marginBottom:12}}>🍽️</div>
           <h1 style={{color:"#fff",fontSize:48,margin:0,letterSpacing:-1}}>
@@ -213,7 +214,7 @@ function LoginScreen({ onLogin }) {
           </p>
         </div>
 
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(240px,1fr))",gap:16}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(220px,1fr))",gap:16}}>
           {USERS.map(u => (
             <button key={u.id} onClick={() => onLogin(u)} style={{
               background:"rgba(255,255,255,.05)", border:"1.5px solid rgba(255,255,255,.1)",
